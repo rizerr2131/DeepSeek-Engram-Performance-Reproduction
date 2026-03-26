@@ -1,0 +1,12 @@
+Paper.pdf
+notes/
+
+# Common local/editor noise
+.DS_Store
+*.swp
+*.swo
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
